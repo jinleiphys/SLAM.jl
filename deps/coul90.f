@@ -214,6 +214,7 @@ C---------------------------------------------------------------------
           GAMMA = GJWKB * OMEGA
           P     = F
           Q     = ONE
+          GAMMAI = ONE / GAMMA   ! was unset on this branch: G' and Wronskian wrong (2026-12-09)
         ELSE                                     ! find cf2
           XLTURN = .FALSE.
           PK =  ZERO
